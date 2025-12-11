@@ -1,23 +1,23 @@
-Overview
+Overview :
 
 This project is a simple Jewellery Management System designed to help manage jewellery items, purchases and inventory. It streamlines daily store operations and keeps important information organized in one place.
 
-Features
+Features :
 
-Manage customer details and purchase history
+- Manage customer details and purchase history
 
-Generate bills or invoices
+- Generate bills or invoices
 
-Search and filter items easily
+- Search and filter items easily
 
-Store data in a database
+- Store data in a database
 
-User-friendly interface
+- User-friendly interface
 
-Technologies Used
+Technologies Used :
 
-Frontend: HTML, CSS, JavaScript 
+ Frontend: HTML, CSS, JavaScript 
 
-Backend: Node.js
+ Backend: Node.js
 
-Database: MySQL / SQLite# jewellery_management_dashboard_project
+ Database: MySQL / SQLite# jewellery_management_dashboard_project
